@@ -1,0 +1,29 @@
+# Generated automation workspaces
+/workspace/
+/demo_workspace/
+/interrupt_test_*/
+/symlink_test_*
+/conflict_test_*
+
+# Runtime logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
