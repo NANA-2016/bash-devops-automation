@@ -88,9 +88,9 @@
 - [x] Organised screenshot evidence.
 - [x] Verified final repository contents.
 - [x] Created Git commit.
-- [ ] Created GitHub repository.
-- [ ] Pushed project to GitHub.
-- [ ] Verified final submission.
+- [x] Created GitHub repository.
+- [x] Pushed project to GitHub.
+- [x] Verified final submission.
 
 **Status: IN PROGRESS**
 
@@ -114,14 +114,14 @@
 - [x] Detailed project summary.
 - [x] Completion checklist prepared.
 - [x] Screenshot evidence included.
-- [ ] GitHub repository published.
-- [ ] Submission verified.
+- [x] GitHub repository published.
+- [x] Submission verified.
 
 ## Project Status
 
 All four technical tasks have been successfully implemented and tested.
 
-Final repository organisation and GitHub publication are in progress.
+Final repository organisation, GitHub publication and repository verification have been successfully completed.
 
 **Author:** Faith
 
