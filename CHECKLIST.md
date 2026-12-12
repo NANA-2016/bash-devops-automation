@@ -87,7 +87,7 @@
 - [x] Prepared completion checklist.
 - [x] Organised screenshot evidence.
 - [x] Verified final repository contents.
-- [ ] Created Git commit.
+- [x] Created Git commit.
 - [ ] Created GitHub repository.
 - [ ] Pushed project to GitHub.
 - [ ] Verified final submission.
