@@ -92,7 +92,7 @@
 - [x] Pushed project to GitHub.
 - [x] Verified final submission.
 
-**Status: IN PROGRESS**
+**Status: COMPLETE**
 
 ## Final Technical Test Results
 
